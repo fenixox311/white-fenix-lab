@@ -86,3 +86,21 @@ Cada sesión genera un informe con objetivo, tareas completadas, **errores encon
 ---
 
 *White Fenix Lab — Construido para aprender como profesional, entregar como ingeniero. 🐦‍🔥*
+
+
+## 🛡️ Fase 1 — Seguridad (en curso)
+
+SOC funcional construido sobre la infraestructura base:
+
+| Componente | Rol | Estado |
+|---|---|---|
+| Kali Linux (VLAN 40) | Atacante / pentesting | ✅ |
+| Metasploitable 2 (VLAN 40) | Objetivo vulnerable | ✅ |
+| Wazuh SIEM | Detección a nivel host (HIDS) | ✅ |
+| Suricata (pfSense) | Detección a nivel red (NIDS) — 22k+ reglas | ✅ |
+| Syslog pfSense → Wazuh | Alertas unificadas en un dashboard | ✅ |
+| Active Response · Telegram · TheHive | Respuesta y notificación | 🔜 |
+
+**Aprendizaje clave:** HIDS y NIDS detectan superficies distintas. El escaneo nmap
+invisible para el agente en el host fue cazado por Suricata en el perímetro.
+Detección en capas > una sola herramienta.
